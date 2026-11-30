@@ -1,0 +1,25 @@
+LOGLENS REPORT
+==============
+Total requests : 6
+Skipped lines  : 2
+Error rate     : 33.3%
+
+Top IPs
+-------
+  192.168.1.10  3
+  10.0.0.5      2
+  172.16.0.9    1
+
+Top paths
+---------
+  /index.html    3
+  /about.html    1
+  /missing.html  1
+  /login         1
+
+Status classes
+--------------
+  2xx  3
+  3xx  1
+  4xx  1
+  5xx  1
